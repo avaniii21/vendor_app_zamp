@@ -1,0 +1,16 @@
+{
+  "vendor_id": "VEN-1001",
+  "legal_name": "Northstar Components Pvt Ltd",
+  "country": "India",
+  "tax_id": "27ABCDE1234F1Z5",
+  "bank_account_name": "Northstar Components Pvt Ltd",
+  "bank_account_number": "XXXXXX4821",
+  "bank_country": "India",
+  "contact_email": "ap@northstar.example",
+  "documents": {
+    "business_registration": true,
+    "tax_certificate": true,
+    "bank_proof": true
+  },
+  "declared_duplicate_tax_id": false
+}
